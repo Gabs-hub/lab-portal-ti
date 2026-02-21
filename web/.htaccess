@@ -1,0 +1,6 @@
+RewriteEngine On
+RewriteRule ^$ index.php [L]
+DirectoryIndex index.php
+
+# Bloquear listagem de diretórios
+Options -Indexes

@@ -1,0 +1,11 @@
+Configuração do Outlook (conta corporativa)
+
+1) Abra o Outlook e vá em Arquivo > Adicionar Conta.
+2) Insira seu e-mail corporativo e escolha "Configuração manual" se precisar ajustar IMAP/SMTP.
+3) Para contas Office 365/Exchange, selecione Microsoft Exchange ou Office 365 e autentique com SSO.
+4) Parâmetros comuns (caso seja IMAP):
+   - IMAP server: imap.exemplo.com / Porta: 993 / SSL/TLS
+   - SMTP server: smtp.exemplo.com / Porta: 587 / STARTTLS
+5) Caso haja erro de credenciais, verifique se a senha está correta e se há autenticação multifator.
+
+Se não conseguir configurar, envie solicitado: tipo de conta (Exchange/IMAP), mensagem de erro e prints.

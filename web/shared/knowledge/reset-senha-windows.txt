@@ -1,0 +1,9 @@
+Como resetar a senha do Windows (10/11)
+
+1) Confirme se sua conta é local, Microsoft ou de domínio.
+2) Conta Microsoft: acesse https://account.microsoft.com e use "Esqueci minha senha".
+3) Conta local: se houver outro administrador no PC, peça para alterar a senha em Contas de Usuário.
+4) Computador em domínio/AD: solicite reset à equipe de TI (será feito no Active Directory).
+5) Procedimento de emergência: recuperação com mídia de instalação (somente por equipe técnica).
+
+Dicas: use senhas fortes e ative MFA quando disponível. Se precisar, abra um chamado com informações do usuário e do equipamento.

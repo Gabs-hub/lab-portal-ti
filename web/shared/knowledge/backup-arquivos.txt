@@ -1,0 +1,9 @@
+Backup de Arquivos - Guia Rápido
+
+1) Identifique arquivos e pastas críticos para backup (Documentos, Planilhas, Projetos).
+2) Use soluções corporativas aprovadas (ex.: SharePoint, OneDrive for Business, backup centralizado).
+3) Configure sincronização automática quando possível.
+4) Mantenha cópias redundantes: local + nuvem.
+5) Teste restauração periodicamente para garantir integridade.
+
+Se quiser ajuda para configurar backup automático, abra um chamado indicando seu sistema operacional e volume de dados.

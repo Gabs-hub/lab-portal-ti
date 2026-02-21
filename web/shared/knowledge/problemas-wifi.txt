@@ -1,0 +1,11 @@
+Problemas de Conexão Wi-Fi - Soluções Rápidas
+
+1) Verifique se o Wi-Fi do dispositivo está ligado.
+2) Reinicie o roteador e o computador/dispositivo móvel.
+3) Esqueça a rede e reconecte com a senha correta.
+4) Verifique se outros dispositivos têm conexão — isola o problema.
+5) Atualize drivers de rede (Windows: Gerenciador de Dispositivos > Adaptadores de Rede).
+6) Cheque proxys e VPNs que podem bloquear o tráfego.
+7) Se a conexão for lenta, teste com cabo Ethernet para identificar se é Wi-Fi ou link em geral.
+
+Se persistir, abra chamado indicando: nome do usuário, local, SSID e horário do problema.

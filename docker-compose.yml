@@ -1,0 +1,8 @@
+services:
+  lab:
+    build: .
+    container_name: lab_v3
+    ports:
+      - "80:80"
+      - "23:23"
+    restart: unless-stopped

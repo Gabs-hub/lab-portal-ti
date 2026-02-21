@@ -1,0 +1,10 @@
+Problemas com Impressora - Soluções Comuns
+
+1) Verifique se a impressora está ligada e conectada (USB/Network).
+2) Cheque papel, toner/cartucho e filas de impressão.
+3) Reinicie o spooler de impressão (Windows: services.msc > Print Spooler > Reiniciar).
+4) Atualize ou reinstale o driver mais recente do fabricante.
+5) Para impressoras de rede, verifique IP/porta e se a impressora responde ao ping.
+6) Teste impressão a partir de outro computador para isolar problema.
+
+Se precisar, abra chamado informando modelo da impressora, erro exibido e número de série.
